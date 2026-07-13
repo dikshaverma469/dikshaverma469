@@ -68,7 +68,7 @@ A full-stack expense tracking application that helps users manage income and exp
 React.js • Node.js • Express.js • MongoDB
 
 🔗 Repository:
-https://github.com/dikshaverma469/expense-tracker-mern
+(https://github.com/dikshaverma469/Expense-Tracker.git)
 
 ---
 
@@ -87,7 +87,7 @@ A Machine Learning application that predicts diabetes risk using patient health 
 Python • Pandas • NumPy • Scikit-learn • Matplotlib
 
 🔗 Repository:
-https://github.com/dikshaverma469/diabetes-prediction-system
+(https://github.com/dikshaverma469/Diabetes-Prediction-System.git)
 
 
 
