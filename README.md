@@ -11,7 +11,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 - 💻 Passionate about Full Stack Web Development
 - 🤖 Interested in Machine Learning and AI
@@ -51,9 +51,9 @@
 
 ---
 
-# 🚀 Featured Projects
+#  Featured Projects
 
-## 💰 Expense Tracker (MERN Stack)
+##  Expense Tracker (MERN Stack)
 
 A full-stack expense tracking application that helps users manage income and expenses securely.
 
