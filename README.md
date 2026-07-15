@@ -3,7 +3,7 @@
 
 # Hi 👋, I'm Diksha Verma
 
-🎓 B.Tech in Electronics & Communication Engineering at IGDTUW
+🎓 B.Tech at IGDTUW
 
 💻 Full Stack Developer | MERN Stack Developer | Machine Learning Enthusiast
 
@@ -15,14 +15,14 @@
 
 - 💻 Passionate about Full Stack Web Development
 - 🤖 Interested in Machine Learning and AI
-- 🌱 Currently improving my Data Structures & Algorithms skills
+- 🌱 Currently improving my Data Structures & Algorithms skills(DSA)
 - 🤝 Open to internships and collaboration opportunities
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Languages              
 - C
 - C++
 - Python
@@ -47,7 +47,7 @@
 - Git
 - GitHub
 - VS Code
-- Linux
+  
 
 ---
 
