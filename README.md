@@ -3,7 +3,7 @@
 
 # Hi 👋, I'm Diksha Verma
 
-🎓 B.Tech at IGDTUW
+🎓 B.Tech student at IGDTUW
 
 💻 Full Stack Developer | MERN Stack Developer | Machine Learning Enthusiast
 
@@ -22,74 +22,11 @@
 
 ## 🛠️ Tech Stack
 
-### Languages              
-- C
-- C++
-- Python
-- SQL
-- JavaScript
-
-### Frontend
-- React.js
-- HTML5
-- CSS3
-
-### Backend
-- Node.js
-- Express.js
-- REST APIs
-
-### Database
-- MongoDB
-- MySQL
-
-### Tools
-- Git
-- GitHub
-- VS Code
-  
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode" />
+</p>
 
 ---
-
-#  Featured Projects
-
-##  Expense Tracker (MERN Stack)
-
-A full-stack expense tracking application that helps users manage income and expenses securely.
-
-### Features
-- 🔐 JWT Authentication
-- 📊 Interactive Dashboard
-- 💸 Income & Expense Tracking
-- 📈 Monthly Spending Charts
-- 📱 Responsive Design
-
-**Tech Stack**
-React.js • Node.js • Express.js • MongoDB
-
-🔗 Repository:
-(https://github.com/dikshaverma469/Expense-Tracker.git)
-
----
-
-## 🩺 Diabetes Prediction System
-
-A Machine Learning application that predicts diabetes risk using patient health data.
-
-### Features
-- Data Preprocessing
-- Exploratory Data Analysis
-- Random Forest
-- Gradient Boosting
-- Real-time Prediction
-
-**Tech Stack**
-Python • Pandas • NumPy • Scikit-learn • Matplotlib
-
-🔗 Repository:
-(https://github.com/dikshaverma469/Diabetes-Prediction-System.git)
-
-
 
 ## 📫 Connect with Me
 
@@ -100,3 +37,5 @@ Python • Pandas • NumPy • Scikit-learn • Matplotlib
 
 🌐 GitHub:
 https://github.com/dikshaverma469
+
+ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
