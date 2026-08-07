@@ -5,7 +5,7 @@
 
 🎓 B.Tech student at IGDTUW
 
-💻 Full Stack Developer | MERN Stack Developer | Machine Learning Enthusiast
+💻 Full Stack Developer | MERN Stack Developer | 
 
 🌱 Open Source Contributor (GSSoC'26 & OSCG'26)
 
